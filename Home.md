@@ -3,7 +3,8 @@
 This is where helpful information can be stored.
 
 ##Setup documentation and tutorials
-* [Intellij Wrangling Guide](https://github.com/bcroden/QuizDeck-Server/wiki/Getting-Intellij-to-Run-QuizDeck-Server-with-Jython)
+* [Intellij Wrangling Guide](https://github.com/bcroden/QuizDeck-Server/wiki/Configuring-Intellij)
+* [Analysis Synthesis](https://github.com/bcroden/QuizDeck-Server/wiki/Analysis-Synthesis)
 
 ##Useful Links
 * [Jython](http://www.jython.org/)
