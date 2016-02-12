@@ -17,12 +17,12 @@ The following pieces of information are needed before a quiz based analysis algo
 2. Call the factory's `getAnalysisUsing` method using the `QuizAlgorithm` enumeration to indicate which algorithm should be used.
 3. Cast the `Object` returned to one of the analysis interfaces such as `StaticAnalysis`.
 4. Call the `performAnalysis` method to cause the analysis to begin.
-5. Call the appropriate method for the desired output format, i.e. `toExcel`  
+5. Call the appropriate method for the desired output format, i.e. `getResults`  
 
 Below is an example of implementing these steps.
 ```java
 QuizAnalysisFactory factory = new QuizAnalysisFactory();  
 StaticAnalysis analysis = (StaticAnalysis) factory.getAnalysisUsing(QuizAlgorithm.ACCURACY);
 analysis.performAnalysis();
-analysis.toExcel("path/to/output/directory");
+AnalysisResults results = analysis.getResults();
 ```
