@@ -3,7 +3,7 @@
   1. [A Stream is a Fancy for Loop](#a-stream-is-a-fancy-for-Loop)
   2. [Streams Break the Rules](#streams-break-the-rules)
 2. [Examples](#examples)
-  1. [Filtering, Mapping, and Collecting](#filtering,-mapping,-and-collecting)
+  1. [Filtering, Mapping, and Collecting](#filtering-mapping-and-collecting)
   2. [Why is it worth it?](why-is-it-worth-it?)
 
 ###Explanations
@@ -34,7 +34,7 @@ myListOfStrings.stream().forEach(s -> { System.out.println(s); });
 myListOfStrings.stream().forEach(s -> System.out.println(s));
 ```
 ###Examples
-#####Filtering, Mapping, and Collecting
+#####Filtering Mapping and Collecting
 * Using a filter allows you to apply a `forEach` to only certain items in a list. For example, here is a for loop translated into a stream operation
 ```java
 /* Using loops */
