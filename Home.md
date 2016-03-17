@@ -7,6 +7,7 @@ This is where helpful information can be stored.
 
 ###Analysis output breakdowns
 * [Quiz Accuracy](https://github.com/bcroden/QuizDeck-Server/wiki/Quiz-Accuracy-Analysis)
+* [Quiz Indecisiveness](https://github.com/bcroden/QuizDeck-Server/wiki/Quiz-Indecisiveness-Analysis)
 
 ##Useful Links
 * [JUnit Wiki](https://github.com/junit-team/junit/wiki)
