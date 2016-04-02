@@ -4,7 +4,7 @@
 * `Net Accuracy` An unweighted average of individual quiz accuracy scores. A quiz accuracy score is the unweighted average accuracy of all users who participated in the quiz.
 
 ###Label Data
-* `data` A mapping from quiz titles to the [analysis](quiz_level_analysis) of the given quiz.
+* `data` A mapping from quiz titles to the analysis of the given quiz (see below).
 
 ##Quiz Level Analysis
 
